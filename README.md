@@ -1,4 +1,4 @@
-Design-Based-On-Body-Circular-Patch-Antenna-for-Breast-Cancer-Detection, Question about the schene
+Design-Based-On-Body-Circular-Patch-Antenna-for-Breast-Cancer-Detection
 ----------------------------------------------------------------------
 
 
