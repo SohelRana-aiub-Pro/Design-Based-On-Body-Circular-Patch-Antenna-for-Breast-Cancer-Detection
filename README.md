@@ -253,5 +253,12 @@ This project is intended for academic and research purposes. It is not a clinica
 
 
 
-Academic/ Capstone Project outcome for paid acess; https://ieeexplore.ieee.org/document/8928707 
-And for free access; https://www.researchgate.net/publication/338199295_On-Body_Circular_Patch_Antenna_for_Breast_Cancer_Detection
+References; 
+
+
+
+
+Academic/ Capstone Project outcome for paid acess Article; https://ieeexplore.ieee.org/document/8928707 
+
+
+And for free access article; https://www.researchgate.net/publication/338199295_On-Body_Circular_Patch_Antenna_for_Breast_Cancer_Detection
