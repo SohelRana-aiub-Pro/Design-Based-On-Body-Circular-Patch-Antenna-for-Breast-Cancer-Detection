@@ -1,21 +1,12 @@
 Design-Based-On-Body-Circular-Patch-Antenna-for-Breast-Cancer-Detection
 ----------------------------------------------------------------------
 
-# On-Body Circular Patch Antenna for Breast Cancer Detection
-
-## Overview
-
 This project presents the design and simulation of an **on-body circular microstrip patch antenna** for breast cancer detection using microwave sensing technology.
 
 The proposed system uses a wearable circular patch antenna placed close to a breast tissue model. Since cancerous tissues have different electromagnetic properties compared to normal tissues, the presence of a tumor causes measurable changes in antenna parameters such as **reflection coefficient (S11)**, resonant frequency, efficiency, and electromagnetic field distribution.
 
-The project is inspired by the research paper:
 
-**"On-Body Circular Patch Antenna for Breast Cancer Detection"**  
-Published in IEEE International Electromagnetics and Antenna Conference (IEMANTENNA), 2019.  
-:contentReference[oaicite:1]{index=1}
 
----
 
 ## Project Objective
 
@@ -149,7 +140,6 @@ The antenna response is compared between both cases.
 ## Software Requirements
 
 - CST Studio Suite
-- MATLAB (optional for data processing)
 
 ## Simulation Steps
 
@@ -243,31 +233,10 @@ Possible improvements include:
 
 ---
 
-# Project Structure
-
-
-Breast-Cancer-Antenna-Detection/
-│
-├── README.md
-│
-├── CST_Files/
-│ └── antenna_design.cst
-│
-├── Simulation_Results/
-│ ├── S11_Result.png
-│ ├── SAR_Result.png
-│ └── Radiation_Pattern.png
-│
-├── Documentation/
-│ └── Project_Report.pdf
-│
-└── References/
-└── Research_Paper.pdf
-
-
----
 
 # Technologies Used
+
+
 
 | Technology | Purpose |
 |------------|---------|
@@ -278,29 +247,6 @@ Breast-Cancer-Antenna-Detection/
 
 ---
 
-# Reference
-
-Abdul Aziz, Dhrubo Ahmad, Taslima Akter Shila, Sohel Rana, Raja Rashidul Hasan, Md. Abdur Rahman.
-
-**"On-Body Circular Patch Antenna for Breast Cancer Detection."**
-
-IEEE International Electromagnetics and Antenna Conference (IEMANTENNA), 2019.  
-:contentReference[oaicite:5]{index=5}
-
----
 
 # Disclaimer
-
 This project is intended for academic and research purposes. It is not a clinically approved medical diagnostic system.
-
-
-
-
-
-
-
-
-
-Main ideas of this project; The main goal of this thesis based project(Capstone Project) is to detect the presence of breast cancer tumors in women by the variation of S11 parameter of a microstrip patch antenna. In Simulation works, we experimented the Rectangular & Circular microstrip patch antenna design with CST Software(CST Studio Suite).
-
-Thesis based Project(Capstone Project) outcomes; https://dspace.aiub.edu/jspui/handle/123456789/1004
