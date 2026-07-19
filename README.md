@@ -250,3 +250,8 @@ Possible improvements include:
 
 # Disclaimer
 This project is intended for academic and research purposes. It is not a clinically approved medical diagnostic system.
+
+
+
+Academic/ Capstone Project outcome for paid acess; https://ieeexplore.ieee.org/document/8928707 
+And for free access; https://www.researchgate.net/publication/338199295_On-Body_Circular_Patch_Antenna_for_Breast_Cancer_Detection
